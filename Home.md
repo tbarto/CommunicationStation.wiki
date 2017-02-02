@@ -5,3 +5,4 @@ To Do:
 - [ ] Login/authentication
 - [ ] Error handling
 - [ ] Add sections, stores
+- [ ] have server serve different files (table vs. station)
